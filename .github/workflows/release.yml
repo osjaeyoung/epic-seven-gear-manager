@@ -1,6 +1,7 @@
 name: Windows release
 
 on:
+  workflow_dispatch:
   push:
     tags:
       - 'v*'
@@ -27,6 +28,9 @@ jobs:
       PYTHONUTF8: '1'
 
     steps:
+      - name: Require a release tag
+        run: |
+          if ($env:GITHUB_REF_TYPE -ne 'tag') { throw 'Run this workflow on a release tag.' }
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false

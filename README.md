@@ -4,6 +4,8 @@ Fribbels에서 내보낸 장비 파일을 읽어 강화 후보와 정리 후보�
 
 ## 처음 사용하기
 
+[게임 필터 예시와 수동 판매 반영을 포함한 사용법](사용법.md)
+
 1. [최신 Windows 배포판](https://github.com/osjaeyoung/epic-seven-gear-manager/releases/latest)에서 `EpicSevenGearManager.exe`를 내려받습니다. 실행 파일에는 Python과 Node.js가 포함되어 있습니다.
 2. Fribbels에서 최신 장비 목록을 내보냅니다. 프로그램을 열고 **파일 선택…**에서 내보낸 `gear.txt` 또는 JSON 파일을 선택합니다.
 3. **장비 판정**을 누른 뒤 **판정 이유 보기 (HTML)**에서 영웅 역할과 옵션 조합, 유지·강화·정리 근거를 확인합니다. 판정 설정을 변경하면 같은 파일로 다시 판정할 수 있습니다.
