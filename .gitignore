@@ -1,0 +1,17 @@
+.venv*/
+__pycache__/
+*.py[cod]
+build/
+dist/
+build_resources/
+*.exe
+*.sqlite*
+gear.txt
+autosave.json
+장비판정.json
+판정설정.json
+reports/
+outputs/
+*.log
+.env
+.env.*

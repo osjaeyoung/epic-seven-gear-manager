@@ -1,0 +1,127 @@
+name: Windows release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions: {}
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: windows-2022
+    timeout-minutes: 35
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      GEAR_RELEASE_POLICY_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.event.repository.default_branch }}/.github/update-policy.json
+      PYTHONUTF8: '1'
+
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+          architecture: x64
+
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24.21.0'
+          architecture: x64
+          package-manager-cache: false
+
+      - name: Verify release tag and public update policy
+        run: |
+          if ($env:GITHUB_REF_NAME -cnotmatch '^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$') {
+            throw 'Release tags must have the form vX.Y.Z.'
+          }
+          $version = $env:GITHUB_REF_NAME.Substring(1)
+          $source = Get-Content backend/src/gear_cleanup/update_policy.py -Raw -Encoding utf8
+          $declared = [regex]::Match($source, '(?m)^VERSION\s*=\s*"([0-9.]+)"\s*$')
+          if (!$declared.Success -or $declared.Groups[1].Value -cne $version) { throw 'Tag and application version differ.' }
+          $tracked = Get-Content .github/update-policy.json -Raw -Encoding utf8 | ConvertFrom-Json
+          $live = Invoke-RestMethod -Uri $env:GEAR_RELEASE_POLICY_URL
+          foreach ($policy in @($tracked, $live)) {
+            if ($policy.download_url -cne "https://github.com/$env:GITHUB_REPOSITORY/releases/latest") {
+              throw 'The update policy must link to this repository.'
+            }
+            foreach ($v in @($policy.minimum_version, $policy.latest_version)) {
+              if ($v -notmatch '^\d+\.\d+\.\d+$') { throw 'Invalid policy version.' }
+            }
+            if ([version]$policy.minimum_version -gt [version]$policy.latest_version -or
+                [version]$policy.latest_version -gt [version]$version) { throw 'Inconsistent policy version range.' }
+          }
+
+      - name: Install build dependencies and test the gear engine
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements-build.txt
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          node --test tests/fervor-trial.test.cjs
+
+      - name: Build from checked-out source
+        run: python build.py
+
+      - name: Run the packaged diagnostic using a temporary synthetic inventory
+        run: |
+          $env:GEAR_CLEANUP_UPDATE_POLICY_URL = (Resolve-Path .github/update-policy.json).Path
+          $result = Join-Path $env:RUNNER_TEMP 'gear-self-test.json'
+          $exe = (Resolve-Path 'dist/에픽세븐 장비관리.exe').Path
+          $proc = Start-Process -FilePath $exe -ArgumentList ('--self-test "{0}"' -f $result) -Wait -PassThru -WindowStyle Hidden
+          if (!(Test-Path -LiteralPath $result -PathType Leaf)) { throw "Diagnostic did not produce a result (exit $($proc.ExitCode))." }
+          $diag = Get-Content -LiteralPath $result -Raw -Encoding utf8 | ConvertFrom-Json
+          if ($proc.ExitCode -ne 0 -or $diag.ok -ne $true -or $diag.ocr -ne $true -or
+              $diag.html -ne $true -or $diag.equipButtonDispatch -ne $true) {
+            throw "Packaged diagnostic failed: $($diag.error)"
+          }
+
+      - name: Prepare release assets
+        run: |
+          New-Item -ItemType Directory -Path release-assets | Out-Null
+          Copy-Item -LiteralPath 'dist/에픽세븐 장비관리.exe' -Destination release-assets/EpicSevenGearManager.exe
+          Copy-Item -LiteralPath build_resources/legal/Source.zip,build_resources/legal/Licenses.zip -Destination release-assets
+
+      - name: Record Defender availability and scan result
+        shell: powershell
+        run: ./.github/release-defender.ps1
+
+      - name: Compute checksums
+        run: |
+          $checks = Get-ChildItem -LiteralPath release-assets -File | Sort-Object Name | ForEach-Object {
+            $digest = (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$digest  $($_.Name)"
+          }
+          $checks | Set-Content release-assets/SHA256SUMS.txt -Encoding ascii
+
+      - name: Attest build provenance
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4
+        with:
+          subject-path: 'release-assets/*'
+
+      - name: Publish verified release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $assets = (Get-ChildItem -LiteralPath release-assets -File).FullName
+          $notes = Join-Path $env:RUNNER_TEMP 'release-notes.md'
+          @(
+            "Windows x64. Built from tag $env:GITHUB_REF_NAME, commit $env:GITHUB_SHA."
+            ''
+            'Download EpicSevenGearManager.exe. Source.zip and Licenses.zip match the archives bundled into this build.'
+            ''
+            'SHA256SUMS.txt lists the distribution files. Defender-scan.txt records whether the runner could scan this exact EXE.'
+            ''
+            ('Verify build provenance with ' + '`gh attestation verify EpicSevenGearManager.exe --repo ' + $env:GITHUB_REPOSITORY + '`.')
+          ) | Set-Content -LiteralPath $notes -Encoding utf8
+          gh release create $env:GITHUB_REF_NAME @assets --repo $env:GITHUB_REPOSITORY --verify-tag --title $env:GITHUB_REF_NAME --notes-file $notes

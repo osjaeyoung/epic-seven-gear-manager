@@ -1,0 +1,7984 @@
+[
+ {
+  "heroId": "c1007",
+  "heroName": "빌트레드",
+  "buildName": "공격력 치명 딜러형",
+  "sets": [
+   "DestructionSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1007",
+  "heroName": "빌트레드",
+  "buildName": "속도 기각·광역딜",
+  "sets": [
+   "SpeedSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "Speed",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1007",
+  "heroName": "빌트레드",
+  "buildName": "속도+치명 대체형",
+  "sets": [
+   "SpeedSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "Speed",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1009",
+  "heroName": "샬롯",
+  "buildName": "저항 확정치명 공격 생존형",
+  "sets": [
+   "LifestealSet",
+   "ResistSet",
+   "CounterSet",
+   "DestructionSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1009",
+  "heroName": "샬롯",
+  "buildName": "확정치명 공격 생존형",
+  "sets": [
+   "LifestealSet",
+   "ImmunitySet",
+   "CounterSet",
+   "DestructionSet",
+   "HealthSet",
+   "ReversalSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1014",
+  "heroName": "시더",
+  "buildName": "속도 기각·단일딜",
+  "sets": [
+   "SpeedSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "Speed",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1014",
+  "heroName": "시더",
+  "buildName": "속도+치명 대체형",
+  "sets": [
+   "SpeedSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "Speed",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1022",
+  "heroName": "빛의 루엘",
+  "buildName": "생명력·저항 부활 지원형",
+  "sets": [
+   "ReversalSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1022",
+  "heroName": "빛의 루엘",
+  "buildName": "생명력·저항 부활 지원형",
+  "sets": [
+   "ReversalSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1022",
+  "heroName": "빛의 루엘",
+  "buildName": "생명력·저항 부활 지원형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1022",
+  "heroName": "빛의 루엘",
+  "buildName": "생명력·저항 부활 지원형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1023",
+  "heroName": "카일론",
+  "buildName": "저항 반격 딜러",
+  "sets": [
+   "CounterSet",
+   "ResistSet",
+   "ImmunitySet",
+   "RiposteSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "CriticalHitChancePercent",
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  }
+ },
+ {
+  "heroId": "c1027",
+  "heroName": "찰스",
+  "buildName": "공격 치명 생존형",
+  "sets": [
+   "DestructionSet",
+   "PenetrationSet",
+   "CounterSet",
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "CriticalHitChancePercent",
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1055",
+  "heroName": "제뉴아",
+  "buildName": "속도+격류 공격 딜러",
+  "sets": [
+   "SpeedSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1060",
+  "heroName": "슈니엘",
+  "buildName": "저항 해제·고정 피해 지원형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1060",
+  "heroName": "슈니엘",
+  "buildName": "저항 해제·고정 피해 지원형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1060",
+  "heroName": "슈니엘",
+  "buildName": "저항 해제·고정 피해 지원형",
+  "sets": [
+   "SpeedSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1073",
+  "heroName": "카웨릭",
+  "buildName": "고속 치명 딜러형",
+  "sets": [
+   "SpeedSet",
+   "FervorSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1073",
+  "heroName": "카웨릭",
+  "buildName": "속도 치명딜러",
+  "sets": [
+   "SpeedSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "Speed",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1073",
+  "heroName": "카웨릭",
+  "buildName": "치명 세트 대체형",
+  "sets": [
+   "SpeedSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "Speed",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1104",
+  "heroName": "모르트",
+  "buildName": "생명력 치명 딜러형",
+  "sets": [
+   "DestructionSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1104",
+  "heroName": "모르트",
+  "buildName": "속도+체력 생명력 치명딜러",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "HealthPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1104",
+  "heroName": "모르트",
+  "buildName": "속도+치명 생명력 치명딜러",
+  "sets": [
+   "SpeedSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "HealthPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1109",
+  "heroName": "랑디",
+  "buildName": "속도+격류 공격 딜러",
+  "sets": [
+   "SpeedSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1109",
+  "heroName": "랑디",
+  "buildName": "속도+치명 대체형",
+  "sets": [
+   "SpeedSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1112",
+  "heroName": "폴리티스",
+  "buildName": "약화 제어형",
+  "sets": [
+   "ImmunitySet",
+   "WeakeningSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1112",
+  "heroName": "폴리티스",
+  "buildName": "약화+적중 제어형",
+  "sets": [
+   "HitSet",
+   "WeakeningSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "EffectivenessPercent",
+   "Speed",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1117",
+  "heroName": "벨리안",
+  "buildName": "생명력 치명·제어형",
+  "sets": [
+   "CounterSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectivenessPercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1117",
+  "heroName": "벨리안",
+  "buildName": "생명력 치명·제어형",
+  "sets": [
+   "CounterSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectivenessPercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1117",
+  "heroName": "벨리안",
+  "buildName": "생명력 치명·제어형",
+  "sets": [
+   "ImmunitySet",
+   "ProtectionSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectivenessPercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1117",
+  "heroName": "벨리안",
+  "buildName": "생명력 치명·제어형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectivenessPercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1117",
+  "heroName": "벨리안",
+  "buildName": "생명력 치명·제어형",
+  "sets": [
+   "SpeedSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectivenessPercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1129",
+  "heroName": "아리아",
+  "buildName": "속도+방어 방어력 치명딜러",
+  "sets": [
+   "SpeedSet",
+   "DefenseSet"
+  ],
+  "stats": [
+   "DefensePercent",
+   "HealthPercent",
+   "CriticalHitDamagePercent",
+   "CriticalHitChancePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Defense",
+   "Health"
+  ],
+  "primaryStats": [
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "DefensePercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1129",
+  "heroName": "아리아",
+  "buildName": "흡혈 저항 방어딜러",
+  "sets": [
+   "LifestealSet",
+   "ResistSet",
+   "CriticalSet",
+   "HealthSet",
+   "ImmunitySet",
+   "DefenseSet"
+  ],
+  "stats": [
+   "DefensePercent",
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Defense",
+   "Health"
+  ],
+  "primaryStats": [
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent",
+   "CriticalHitChancePercent"
+  ],
+  "concentrationPriority": [
+   "DefensePercent",
+   "EffectResistancePercent",
+   "CriticalHitDamagePercent",
+   "CriticalHitChancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "DefensePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "DefensePercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "HealthPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1133",
+  "heroName": "지오",
+  "buildName": "적중 겸용 치명 딜러형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1133",
+  "heroName": "지오",
+  "buildName": "적중 겸용 치명 딜러형",
+  "sets": [
+   "SpeedSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1133",
+  "heroName": "지오",
+  "buildName": "적중 겸용 치명 딜러형",
+  "sets": [
+   "SpeedSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1141",
+  "heroName": "비후",
+  "buildName": "공격 적중 비치명 생존형",
+  "sets": [
+   "SpeedSet",
+   "HitSet",
+   "TorrentSet",
+   "CounterSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "AttackPercent",
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1147",
+  "heroName": "후미르",
+  "buildName": "속도+적중 제어형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1148",
+  "heroName": "엘비라",
+  "buildName": "고저항 생존형",
+  "sets": [
+   "CounterSet",
+   "ResistSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1148",
+  "heroName": "엘비라",
+  "buildName": "속도+저항 제어 지원형",
+  "sets": [
+   "SpeedSet",
+   "ResistSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectivenessPercent"
+  ],
+  "primaryStats": [
+   "EffectResistancePercent",
+   "Speed",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "EffectResistancePercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1153",
+  "heroName": "하르세티",
+  "buildName": "약화+적중 저속 제어형",
+  "sets": [
+   "HitSet",
+   "WeakeningSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "EffectivenessPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "EffectivenessPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1153",
+  "heroName": "하르세티",
+  "buildName": "저속 생명력 제어형",
+  "sets": [
+   "HealthSet",
+   "WeakeningSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1161",
+  "heroName": "불사형 오공",
+  "buildName": "공격 보호막 치명브루저",
+  "sets": [
+   "LifestealSet",
+   "CriticalSet",
+   "DestructionSet",
+   "PenetrationSet",
+   "CounterSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "CriticalHitChancePercent",
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c1168",
+  "heroName": "리나크",
+  "buildName": "고속 비치명 관통형",
+  "sets": [
+   "SpeedSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1168",
+  "heroName": "리나크",
+  "buildName": "고속 비치명 관통형",
+  "sets": [
+   "SpeedSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1176",
+  "heroName": "설화",
+  "buildName": "반격 면역 생명딜 예비",
+  "sets": [
+   "CounterSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "DefensePercent",
+   "Speed",
+   "AttackPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "Speed"
+   ]
+  }
+ },
+ {
+  "heroId": "c1176",
+  "heroName": "설화",
+  "buildName": "응수 생명 치명 딜러",
+  "sets": [
+   "RiposteSet",
+   "ImmunitySet",
+   "PenetrationSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "DefensePercent",
+   "Speed",
+   "AttackPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "Speed"
+   ]
+  }
+ },
+ {
+  "heroId": "c1176",
+  "heroName": "설화",
+  "buildName": "응수 치명 보완 예비",
+  "sets": [
+   "RiposteSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "DefensePercent",
+   "Speed",
+   "AttackPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "Speed"
+   ]
+  }
+ },
+ {
+  "heroId": "c1178",
+  "heroName": "헤카테",
+  "buildName": "비치명 관통 공격력형",
+  "sets": [
+   "ImmunitySet",
+   "WarfareSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1178",
+  "heroName": "헤카테",
+  "buildName": "비치명 관통 공격력형",
+  "sets": [
+   "ResistSet",
+   "WarfareSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "AttackPercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1178",
+  "heroName": "헤카테",
+  "buildName": "비치명 관통 공격력형",
+  "sets": [
+   "TorrentSet",
+   "WarfareSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1178",
+  "heroName": "헤카테",
+  "buildName": "비치명 관통 공격력형",
+  "sets": [
+   "WarfareSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1182",
+  "heroName": "이바나",
+  "buildName": "속도+면역 저항 지원형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectResistancePercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "EffectResistancePercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1182",
+  "heroName": "이바나",
+  "buildName": "속도+저항 지원형",
+  "sets": [
+   "SpeedSet",
+   "ResistSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectResistancePercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "EffectResistancePercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1183",
+  "heroName": "에스텔",
+  "buildName": "확정 치명 생명력 반격형",
+  "sets": [
+   "CounterSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1183",
+  "heroName": "에스텔",
+  "buildName": "확정 치명 생명력 반격형",
+  "sets": [
+   "CounterSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1183",
+  "heroName": "에스텔",
+  "buildName": "확정 치명 생명력 반격형",
+  "sets": [
+   "ImmunitySet",
+   "ProtectionSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1191",
+  "heroName": "메이린",
+  "buildName": "확정 치명 공격력 개전형",
+  "sets": [
+   "PenetrationSet",
+   "WarfareSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1191",
+  "heroName": "메이린",
+  "buildName": "확정 치명 공격력 개전형",
+  "sets": [
+   "WarfareSet",
+   "FervorSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1192",
+  "heroName": "하루",
+  "buildName": "생명력 치명 딜러형",
+  "sets": [
+   "DestructionSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1192",
+  "heroName": "하루",
+  "buildName": "생명력 치명 딜러형",
+  "sets": [
+   "DestructionSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1192",
+  "heroName": "하루",
+  "buildName": "생명력 치명 딜러형",
+  "sets": [
+   "DestructionSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c1192",
+  "heroName": "하루",
+  "buildName": "생명력 치명 딜러형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2001",
+  "heroName": "기원의 라스",
+  "buildName": "생명력 치명 딜러형",
+  "sets": [
+   "DestructionSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2001",
+  "heroName": "기원의 라스",
+  "buildName": "생명력 치명 딜러형",
+  "sets": [
+   "DestructionSet",
+   "FervorSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2001",
+  "heroName": "기원의 라스",
+  "buildName": "생명력 치명 딜러형",
+  "sets": [
+   "DestructionSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2007",
+  "heroName": "집행관 빌트레드",
+  "buildName": "공격력 치명 딜러형",
+  "sets": [
+   "DestructionSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2007",
+  "heroName": "집행관 빌트레드",
+  "buildName": "공격력 치명 딜러형",
+  "sets": [
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2007",
+  "heroName": "집행관 빌트레드",
+  "buildName": "속도+격류 딜러",
+  "sets": [
+   "SpeedSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c2011",
+  "heroName": "혈검 카린",
+  "buildName": "저항 공격치명 딜러",
+  "sets": [
+   "DestructionSet",
+   "ResistSet",
+   "CounterSet",
+   "ImmunitySet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "CriticalHitChancePercent",
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  }
+ },
+ {
+  "heroId": "c2012",
+  "heroName": "어둠의 코르부스",
+  "buildName": "생명력 관통·저항형",
+  "sets": [
+   "HealthSet",
+   "WarfareSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2012",
+  "heroName": "어둠의 코르부스",
+  "buildName": "생명력 관통·저항형",
+  "sets": [
+   "ImmunitySet",
+   "WarfareSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2015",
+  "heroName": "현자 바알&세잔",
+  "buildName": "고속 수면 제어형",
+  "sets": [
+   "SpeedSet",
+   "FervorSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2015",
+  "heroName": "현자 바알&세잔",
+  "buildName": "고속 수면 제어형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2015",
+  "heroName": "현자 바알&세잔",
+  "buildName": "고속 적중 견제형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "HealthPercent",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2019",
+  "heroName": "화란의 라비",
+  "buildName": "속도+관통 생명력 치명딜러",
+  "sets": [
+   "SpeedSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "HealthPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c2024",
+  "heroName": "잿빛 숲의 이세리아",
+  "buildName": "선턴 해제형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "Speed",
+   "EffectivenessPercent",
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2047",
+  "heroName": "무투가 켄",
+  "buildName": "저항 확정치명 공격생존형",
+  "sets": [
+   "DestructionSet",
+   "PenetrationSet",
+   "LifestealSet",
+   "ResistSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "EffectResistancePercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c2053",
+  "heroName": "사막의 보석 바사르",
+  "buildName": "고저항 해제 지원형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2053",
+  "heroName": "사막의 보석 바사르",
+  "buildName": "고저항 해제 지원형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2053",
+  "heroName": "사막의 보석 바사르",
+  "buildName": "고저항 해제 지원형",
+  "sets": [
+   "SpeedSet",
+   "ResistSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2066",
+  "heroName": "신월의 루나",
+  "buildName": "초고속 해제·봉인 선턴형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2066",
+  "heroName": "신월의 루나",
+  "buildName": "초고속 해제·봉인 선턴형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2073",
+  "heroName": "조율자 카웨릭",
+  "buildName": "속도+체력 지원형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "EffectResistancePercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2076",
+  "heroName": "어둠의 목자 디에네",
+  "buildName": "확정 치명 생명력 제어형",
+  "sets": [
+   "DestructionSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2076",
+  "heroName": "어둠의 목자 디에네",
+  "buildName": "확정 치명 생명력 제어형",
+  "sets": [
+   "DestructionSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitDamagePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent",
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2076",
+  "heroName": "어둠의 목자 디에네",
+  "buildName": "확정 치명 생명력 제어형",
+  "sets": [
+   "DestructionSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2076",
+  "heroName": "어둠의 목자 디에네",
+  "buildName": "확정 치명 생명력 제어형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2076",
+  "heroName": "어둠의 목자 디에네",
+  "buildName": "확정 치명 생명력 제어형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "CriticalHitDamagePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent",
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2080",
+  "heroName": "사령관 파벨",
+  "buildName": "고공격력 치명 후속딜러형",
+  "sets": [
+   "DestructionSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2080",
+  "heroName": "사령관 파벨",
+  "buildName": "고공격력 치명 후속딜러형",
+  "sets": [
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2080",
+  "heroName": "사령관 파벨",
+  "buildName": "공격 치명 후속형",
+  "sets": [
+   "DestructionSet",
+   "TorrentSet",
+   "AttackSet",
+   "CriticalSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "CriticalHitChancePercent",
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  }
+ },
+ {
+  "heroId": "c2080",
+  "heroName": "사령관 파벨",
+  "buildName": "파멸+치명 대체형",
+  "sets": [
+   "DestructionSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Attack",
+   "Speed"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2090",
+  "heroName": "죽음의 탐구자 레이",
+  "buildName": "속도+적중 제어형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectivenessPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2103",
+  "heroName": "영안의 셀린",
+  "buildName": "고속 치명 딜러형",
+  "sets": [
+   "DestructionSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2103",
+  "heroName": "영안의 셀린",
+  "buildName": "고속 치명 딜러형",
+  "sets": [
+   "SpeedSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2103",
+  "heroName": "영안의 셀린",
+  "buildName": "속도+관통 치명딜러",
+  "sets": [
+   "SpeedSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "Speed",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c2111",
+  "heroName": "설국의 솔리타리아",
+  "buildName": "속도+적중 제어형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectivenessPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2112",
+  "heroName": "바다의 유령 폴리티스",
+  "buildName": "고속 적중형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2113",
+  "heroName": "창공의 일리나브",
+  "buildName": "관통저항·해제 생존형",
+  "sets": [
+   "HealthSet",
+   "ResistSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2113",
+  "heroName": "창공의 일리나브",
+  "buildName": "관통저항·해제 생존형",
+  "sets": [
+   "ImmunitySet",
+   "ProtectionSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2113",
+  "heroName": "창공의 일리나브",
+  "buildName": "속도+면역 생명력 치명딜러",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "HealthPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c2113",
+  "heroName": "창공의 일리나브",
+  "buildName": "속도+저항 지원형",
+  "sets": [
+   "SpeedSet",
+   "ResistSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2124",
+  "heroName": "조장 아룬카",
+  "buildName": "방어력 중심 저항 지원형",
+  "sets": [
+   "CounterSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "DefensePercent",
+   "HealthPercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Defense",
+   "Health"
+  ],
+  "primaryStats": [
+   "DefensePercent",
+   "HealthPercent",
+   "EffectResistancePercent"
+  ],
+  "concentrationPriority": [
+   "DefensePercent",
+   "HealthPercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "DefensePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "DefensePercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "DefensePercent",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2124",
+  "heroName": "조장 아룬카",
+  "buildName": "방어력 중심 저항 지원형",
+  "sets": [
+   "HealthSet",
+   "ProtectionSet"
+  ],
+  "stats": [
+   "DefensePercent",
+   "HealthPercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Defense",
+   "Health"
+  ],
+  "primaryStats": [
+   "DefensePercent",
+   "HealthPercent",
+   "EffectResistancePercent"
+  ],
+  "concentrationPriority": [
+   "DefensePercent",
+   "HealthPercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "DefensePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "DefensePercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "DefensePercent",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2124",
+  "heroName": "조장 아룬카",
+  "buildName": "방어력 중심 저항 지원형",
+  "sets": [
+   "ImmunitySet",
+   "ProtectionSet"
+  ],
+  "stats": [
+   "DefensePercent",
+   "HealthPercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Defense",
+   "Health"
+  ],
+  "primaryStats": [
+   "DefensePercent",
+   "HealthPercent",
+   "EffectResistancePercent"
+  ],
+  "concentrationPriority": [
+   "DefensePercent",
+   "HealthPercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "DefensePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "DefensePercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "DefensePercent",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2125",
+  "heroName": "고독한 늑대 페이라",
+  "buildName": "고속 공격·적중 지원형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "Speed",
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "AttackPercent",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent",
+    "AttackPercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2125",
+  "heroName": "고독한 늑대 페이라",
+  "buildName": "고속 해제·아군 가속 선턴형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "AttackPercent",
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2127",
+  "heroName": "후계자 태유",
+  "buildName": "속도 관통 확정치명 딜러",
+  "sets": [
+   "SpeedSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "HealthPercent",
+   "DefensePercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2127",
+  "heroName": "후계자 태유",
+  "buildName": "파멸 관통 확정치명 딜러",
+  "sets": [
+   "DestructionSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "HealthPercent",
+   "DefensePercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2127",
+  "heroName": "후계자 태유",
+  "buildName": "파멸 적중 해제 보조 예비",
+  "sets": [
+   "DestructionSet",
+   "HitSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "HealthPercent",
+   "DefensePercent",
+   "Attack",
+   "Health",
+   "Defense",
+   "EffectivenessPercent"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2128",
+  "heroName": "방관자 화영",
+  "buildName": "반격 공격치명 생존형",
+  "sets": [
+   "CounterSet",
+   "PenetrationSet",
+   "DestructionSet",
+   "SpeedSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "CriticalHitChancePercent",
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "HealthPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c2129",
+  "heroName": "풍기위원 아리아",
+  "buildName": "생명력·치피 주력형",
+  "sets": [
+   "DestructionSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2129",
+  "heroName": "풍기위원 아리아",
+  "buildName": "생명력·치피 주력형",
+  "sets": [
+   "DestructionSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2129",
+  "heroName": "풍기위원 아리아",
+  "buildName": "생명력·치피 주력형",
+  "sets": [
+   "SpeedSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2131",
+  "heroName": "보건교사 율하",
+  "buildName": "생명력 지원형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2131",
+  "heroName": "보건교사 율하",
+  "buildName": "생명력 지원형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2131",
+  "heroName": "보건교사 율하",
+  "buildName": "생명력 지원형",
+  "sets": [
+   "SpeedSet",
+   "ResistSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2132",
+  "heroName": "용왕 샤룬",
+  "buildName": "생존·적중 제어형",
+  "sets": [
+   "SpeedSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2132",
+  "heroName": "용왕 샤룬",
+  "buildName": "속도+적중 제어형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectivenessPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2148",
+  "heroName": "파도의 균열 엘비라",
+  "buildName": "비치명 관통·봉인형",
+  "sets": [
+   "HitSet",
+   "WeakeningSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent",
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2148",
+  "heroName": "파도의 균열 엘비라",
+  "buildName": "비치명 관통·봉인형",
+  "sets": [
+   "PursuitSet",
+   "WeakeningSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "AttackPercent",
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2148",
+  "heroName": "파도의 균열 엘비라",
+  "buildName": "비치명 관통·봉인형",
+  "sets": [
+   "TorrentSet",
+   "WeakeningSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "AttackPercent",
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2181",
+  "heroName": "노토스",
+  "buildName": "생명력 기반 개전형",
+  "sets": [
+   "CriticalSet",
+   "WarfareSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2181",
+  "heroName": "노토스",
+  "buildName": "생명력 기반 개전형",
+  "sets": [
+   "HealthSet",
+   "WarfareSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2181",
+  "heroName": "노토스",
+  "buildName": "생명력 기반 개전형",
+  "sets": [
+   "ImmunitySet",
+   "WarfareSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent",
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2184",
+  "heroName": "살로메",
+  "buildName": "고속 생명력 지원형",
+  "sets": [
+   "SpeedSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2184",
+  "heroName": "살로메",
+  "buildName": "고속 생명력 지원형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2184",
+  "heroName": "살로메",
+  "buildName": "고속 생명력 지원형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2184",
+  "heroName": "살로메",
+  "buildName": "고속 생명력 지원형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2185",
+  "heroName": "리안나 루시엘라",
+  "buildName": "고속 치명 딜러형",
+  "sets": [
+   "SpeedSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2185",
+  "heroName": "리안나 루시엘라",
+  "buildName": "고속 치명 딜러형",
+  "sets": [
+   "SpeedSet",
+   "CriticalSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2185",
+  "heroName": "리안나 루시엘라",
+  "buildName": "고속 치명 딜러형",
+  "sets": [
+   "SpeedSet",
+   "FervorSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2185",
+  "heroName": "리안나 루시엘라",
+  "buildName": "고속 치명 딜러형",
+  "sets": [
+   "SpeedSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitChancePercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent",
+    "CriticalHitChancePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2186",
+  "heroName": "리제트",
+  "buildName": "생명력 회복 지원형",
+  "sets": [
+   "CounterSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2186",
+  "heroName": "리제트",
+  "buildName": "생명력 회복 지원형",
+  "sets": [
+   "HealthSet",
+   "ProtectionSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2186",
+  "heroName": "리제트",
+  "buildName": "생명력 회복 지원형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2187",
+  "heroName": "바니걸 명탐정 모로",
+  "buildName": "고속 적중형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2187",
+  "heroName": "바니걸 명탐정 모로",
+  "buildName": "깡방 목걸이 몰빵 예비",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectivenessPercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "Defense"
+   ],
+   "Ring": [],
+   "Boots": []
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  },
+  "allowedSlots": [
+   "Necklace"
+  ],
+  "allowedLevels": [
+   85,
+   90
+  ]
+ },
+ {
+  "heroId": "c2187",
+  "heroName": "바니걸 명탐정 모로",
+  "buildName": "초고속 해제 선턴형",
+  "sets": [
+   "SpeedSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c2187",
+  "heroName": "바니걸 명탐정 모로",
+  "buildName": "초고속 해제 선턴형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c4123",
+  "heroName": "은결의 크리스티",
+  "buildName": "고저항 전열 지원형",
+  "sets": [
+   "HealthSet",
+   "ResistSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectivenessPercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c4123",
+  "heroName": "은결의 크리스티",
+  "buildName": "고저항 전열 지원형",
+  "sets": [
+   "ResistSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectivenessPercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c4123",
+  "heroName": "은결의 크리스티",
+  "buildName": "고저항 전열 지원형",
+  "sets": [
+   "SpeedSet",
+   "ResistSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectivenessPercent"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5033",
+  "heroName": "전술형 콜리",
+  "buildName": "공격력·적중 고속형",
+  "sets": [
+   "HitSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent",
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5033",
+  "heroName": "전술형 콜리",
+  "buildName": "공격력·적중 고속형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "EffectivenessPercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "AttackPercent",
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5033",
+  "heroName": "전술형 콜리",
+  "buildName": "속도+적중 공격·제어형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "EffectivenessPercent",
+   "Speed",
+   "HealthPercent",
+   "DefensePercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5069",
+  "heroName": "여명의 서곡 루트비히",
+  "buildName": "속도+적중 제어형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "EffectivenessPercent",
+   "Speed",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5069",
+  "heroName": "여명의 서곡 루트비히",
+  "buildName": "약화+적중 제어형",
+  "sets": [
+   "HitSet",
+   "WeakeningSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "EffectivenessPercent",
+   "Speed",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "EffectivenessPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5069",
+  "heroName": "여명의 서곡 루트비히",
+  "buildName": "약화·적중 제어형",
+  "sets": [
+   "PursuitSet",
+   "WeakeningSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5069",
+  "heroName": "여명의 서곡 루트비히",
+  "buildName": "약화·적중 제어형",
+  "sets": [
+   "SpeedSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5089",
+  "heroName": "밤의 연화 릴리아스",
+  "buildName": "확정 치명 저생명 공격력형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack",
+   "DefensePercent",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5089",
+  "heroName": "밤의 연화 릴리아스",
+  "buildName": "확정 치명 저생명 공격력형",
+  "sets": [
+   "SpeedSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack",
+   "DefensePercent",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5110",
+  "heroName": "한낮의 유영 플랑",
+  "buildName": "명중시 확정치명 공격형",
+  "sets": [
+   "DestructionSet",
+   "PenetrationSet",
+   "SpeedSet",
+   "TorrentSet",
+   "RiposteSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [
+    "HealthPercent"
+   ],
+   "Ring": [
+    "HealthPercent"
+   ],
+   "Boots": [
+    "HealthPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c5110",
+  "heroName": "한낮의 유영 플랑",
+  "buildName": "속도+관통 치확 제외 딜러",
+  "sets": [
+   "SpeedSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "HealthPercent",
+   "DefensePercent",
+   "Attack",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": [
+    "AttackPercent"
+   ]
+  }
+ },
+ {
+  "heroId": "c5110",
+  "heroName": "한낮의 유영 플랑",
+  "buildName": "확정 치명 공격력형",
+  "sets": [
+   "DestructionSet",
+   "PenetrationSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5110",
+  "heroName": "한낮의 유영 플랑",
+  "buildName": "확정 치명 공격력형",
+  "sets": [
+   "PenetrationSet",
+   "TorrentSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5110",
+  "heroName": "한낮의 유영 플랑",
+  "buildName": "확정 치명 공격력형 · 소수 대안",
+  "sets": [
+   "PenetrationSet",
+   "RiposteSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed",
+   "Attack"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "CriticalHitDamagePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "CriticalHitDamagePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "CriticalHitDamagePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5112",
+  "heroName": "미지의 개척자 폴리티스",
+  "buildName": "고정 피해·해제 지원형",
+  "sets": [
+   "CounterSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5112",
+  "heroName": "미지의 개척자 폴리티스",
+  "buildName": "고정 피해·해제 지원형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5112",
+  "heroName": "미지의 개척자 폴리티스",
+  "buildName": "고정 피해·해제 지원형",
+  "sets": [
+   "SpeedSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5190",
+  "heroName": "오브",
+  "buildName": "초고속 제어 선턴형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c5190",
+  "heroName": "오브",
+  "buildName": "초고속 제어 선턴형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c6005",
+  "heroName": "천칭의 주인",
+  "buildName": "저항 지원형",
+  "sets": [
+   "SpeedSet",
+   "HealthSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c6005",
+  "heroName": "천칭의 주인",
+  "buildName": "저항 지원형",
+  "sets": [
+   "SpeedSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c6005",
+  "heroName": "천칭의 주인",
+  "buildName": "저항 지원형",
+  "sets": [
+   "SpeedSet",
+   "ResistSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectResistancePercent",
+   "Speed",
+   "Health",
+   "Defense"
+  ],
+  "primaryStats": [
+   "Speed",
+   "EffectResistancePercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "EffectResistancePercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c6005",
+  "heroName": "천칭의 주인",
+  "buildName": "적중 겸용 지원형",
+  "sets": [
+   "SpeedSet",
+   "HitSet"
+  ],
+  "stats": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "Speed",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "Speed",
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "EffectResistancePercent"
+  ],
+  "concentrationPriority": [
+   "HealthPercent",
+   "DefensePercent",
+   "EffectivenessPercent",
+   "EffectResistancePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "EffectivenessPercent",
+    "EffectResistancePercent"
+   ],
+   "Boots": [
+    "Speed"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c6024",
+  "heroName": "보검의 군주 이세리아",
+  "buildName": "공격력 추가 피해 반격형",
+  "sets": [
+   "CounterSet",
+   "ImmunitySet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c6024",
+  "heroName": "보검의 군주 이세리아",
+  "buildName": "공격력 추가 피해 반격형",
+  "sets": [
+   "CounterSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "AttackPercent",
+    "HealthPercent",
+    "DefensePercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ },
+ {
+  "heroId": "c6024",
+  "heroName": "보검의 군주 이세리아",
+  "buildName": "공격력 추가 피해 반격형",
+  "sets": [
+   "SpeedSet",
+   "PursuitSet"
+  ],
+  "stats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent",
+   "Speed",
+   "Attack",
+   "Health",
+   "Defense",
+   "EffectResistancePercent"
+  ],
+  "primaryStats": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "concentrationPriority": [
+   "AttackPercent",
+   "HealthPercent",
+   "DefensePercent"
+  ],
+  "main": {
+   "Necklace": [
+    "AttackPercent",
+    "HealthPercent",
+    "DefensePercent"
+   ],
+   "Ring": [
+    "AttackPercent"
+   ],
+   "Boots": [
+    "Speed",
+    "AttackPercent"
+   ]
+  },
+  "conditionalMain": {
+   "Necklace": [],
+   "Ring": [],
+   "Boots": []
+  }
+ }
+]
