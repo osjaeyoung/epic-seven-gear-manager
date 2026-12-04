@@ -97,7 +97,7 @@ function loadSnapshot(file,context) {
       speed:mainSpeed ? (speedKnown ? raw.main.value : 0) : (line?.value || 0), speedKnown, speedCeiling,
       conditionalSpeedCeiling, speedProtected:mainSpeed || speedCeiling>=20 || conditionalSpeedCeiling>=20,
       uncertainReforge, reforgeable, flatHits:subs.reduce((n,s)=>n+(flats.has(s.type)&&!s.modified&&s.verified ? s.hits : 0),0),
-      location:equipped?'착용 중':storage?'보관함':'미착용', equipped, equippedId:equippedId ? String(equippedId) : null,
+      location:equipped?'착용 중':storage?'보관함':'미착용', equipped, equippedHero:hero, equippedId:equippedId ? String(equippedId) : null,
       locked:[raw.l,raw.locked,raw.lockedInScanner].some(isMarked), otherworld:[raw.code,raw.mainStatId].some(c=>/(?:^|_)chaos(?:_|$)/i.test(c||'')),
       completed:completed.has(id), storage, storageKnown:typeof raw.storage==='boolean',
       plannedFor:null, issue:errors.length?errors.join(' · '):null};

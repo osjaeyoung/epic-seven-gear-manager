@@ -20,11 +20,14 @@ PACKAGES = ("numpy", "opencv-python", "pillow", "rapidocr-onnxruntime", "onnxrun
 
 def project_files():
     for file in ("main.py", "public_ui.py", "distribution_info.py", "diagnostics.py", "build.py",
-                 "gear_manager.spec", "BUILD.md", "requirements-build.txt", "Node-LICENSE.txt"):
+                 "gear_manager.spec", "BUILD.md", "NOTICE.md", "requirements-build.txt", "Node-LICENSE.txt"):
         yield HERE / file, file
     for file in sorted((HERE / "engine").rglob("*")):
         if file.is_file() and file.suffix in {".py", ".cjs", ".js", ".json", ".html", ".css"} and "__pycache__" not in file.parts:
             yield file, file.relative_to(HERE).as_posix()
+    for file in sorted((HERE / "tools").glob("*.cjs")):
+        yield file, file.relative_to(HERE).as_posix()
+    yield HERE / "tools/epic7coach-roster.json", "tools/epic7coach-roster.json"
     for file in ("src/__init__.py", "src/version.py", "src/core/__init__.py", "src/core/device.py", "LICENSE",
                  "assets/ocr/korean_PP-OCRv4_rec_mobile.onnx", "assets/ocr/LICENSE-RapidOCR.txt", "assets/ocr/README.md"):
         yield BACKEND / file, "backend/" + file

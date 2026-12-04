@@ -62,6 +62,12 @@ dialog{border:1px solid var(--line);border-radius:18px;padding:0;width:min(650px
 </div>
 <dialog id="detail" aria-labelledby="dialogTitle"><div class="dialog-head"><div><div class="eyebrow" id="dialogEyebrow">GEAR DETAIL</div><h2 id="dialogTitle"></h2><p id="dialogSubtitle"></p></div><button class="close-button" id="closeDetail" aria-label="상세 닫기">×</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
 <dialog id="policy" aria-labelledby="policyTitle"><div class="dialog-head"><div><div class="eyebrow">HOW TO READ</div><h2 id="policyTitle">판정 기준과 읽는 법</h2><p>세트별 투자 기준 · 다음 강화 분기</p></div><button class="close-button" id="closePolicy" aria-label="기준 닫기">×</button></div><div class="dialog-body">
+ <details class="profiles-panel" id="heroCatalog">
+  <summary>영웅별 장비 기준</summary>
+  <label class="filter-field">영웅 검색<input id="catalogSearch" type="search" placeholder="한글·영문 이름 또는 영웅 코드"></label>
+  <label class="filter-field">영웅 선택<select id="catalogHero"></select></label>
+  <div id="catalogBuilds" aria-live="polite"></div>
+ </details>
  <ul class="policy-list" id="policyNotes"></ul>
  <p class="source-line" id="sourceSummary"></p>
 </div></dialog>

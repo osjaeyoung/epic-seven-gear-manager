@@ -90,7 +90,7 @@ function render(report, outPath,current,context) {
   if (report.cleanupImport && (summary.inventorySellTargets!==summary.inventoryAutoSelectable+excluded.size ||
       records.filter(r=>r.category==='인벤 수동 확인').length!==excluded.size)) throw Error('장비정리 자동선택 집계와 표시 대상이 다릅니다.');
   const assets = {completionScript:assetAddress(context.outputDir,context.completionScript),localReviewAvailable:false};
-  const data={summary, assets, notes:report.criteria, policy:{version:'독립 판정 '+summary.reportDate}, records};
+  const data={summary, assets, notes:report.criteria, heroCatalog:report.heroCatalog, policy:{version:'독립 판정 '+summary.reportDate}, records};
   const safeData=JSON.stringify(data).replace(/</g,'\\u003c');
   const frontend=fs.readFileSync(path.join(__dirname,'current-review-view.js'),'utf8')
     .replace('let cmdCompleted = new Set();','let cmdCompleted = new Set(RECORDS.filter(r=>r.completed).map(r=>r.id));')

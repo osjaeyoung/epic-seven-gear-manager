@@ -246,7 +246,7 @@ function quality(row,roles,stats,stage,peers,lineCount=stats.length) {
     const stronger=peerScores.filter(x=>x.id!==row.id && x.value>=s.ref+4).length;
     const freeAhead=peerScores.filter(x=>x.id!==row.id && x.free && x.value>=s.ref+4).length;
     const coverage=peerScores.filter(x=>x.id!==row.id).length;
-    const pInfo=(!complete && valid && !noSpeed && flat<2 && (role.owned||role.generic))?
+    const pInfo=(!complete && valid && !noSpeed && flat<2 && role.trialEligible && (role.owned||role.generic))?
       targetProbability(row,s,stats,stage,lineCount):{p:0,focusP:0};
     const rareConcentration=focused && s.focusIndices.some(i=>stats[i].h>=3 &&
       stats[i].value+reforge(stats[i].type,stats[i].h,row.reforgeable)>=focusGoal[stats[i].type]);
@@ -269,7 +269,7 @@ function quality(row,roles,stats,stage,peers,lineCount=stats.length) {
     const coreCombo=s.core.filter(x=>x.value*factor(x.type)>=7.5).length>=3 && s.ref>=60 && freeAhead<5;
     // An already rolled +12 can be worth keeping without meeting the investment target.
     // Check the same role against real peers at the minimum gain on every possible last line.
-    const testFloor=stage===12 && sizedFocusRolls(row,s) && !s.gem && (role.owned||role.generic) && !role.conditional &&
+    const testFloor=stage===12 && role.trialEligible && sizedFocusRolls(row,s) && !s.gem && (role.owned||role.generic) && !role.conditional &&
       !noSpeed && flat===0 && pInfo.p<threshold-1e-9 && freeAhead<2 && s.useful.length>=3 &&
       s.useful.filter(x=>x.h>0).length>=2 && stats.every(x=>x.h===0 || s.useful.includes(x));
     const keepAtFloor=testFloor && stats.every((stat,i)=>{
@@ -285,7 +285,7 @@ function quality(row,roles,stats,stage,peers,lineCount=stats.length) {
       action='강화 시험';priority=5;rasWeaponTrial=true;
     } else if(keepAtFloor) {
       action='보관';priority=4;
-    } else if(!complete && !(role.owned||role.generic) && !noSpeed && flat<2 && valid && (s.ref>=goal(row)-8||rareConcentration)) {
+    } else if(!complete && role.trialEligible && !(role.owned||role.generic) && !noSpeed && flat<2 && valid && (s.ref>=goal(row)-8||rareConcentration)) {
       action='미보유 영웅용 보관';priority=3;
     }
     // Tie-break by quality of the actual match first; use the account priority
@@ -417,6 +417,7 @@ function describe(row,roles,peers,index) {
   } else {
     reason=(keyLines?'이 역할에서 유효한 줄은 '+keyLines+'. ':'')+
       (stage===15?'완성품 보관에 필요한 핵심 부옵 조합·집중도 또는 계정 내 경쟁력 미달.':
+        !state.role.trialEligible?'이 빌드는 참고용으로 등록되어 강화 시험 근거에서 제외됨.':
         state.useful.length<policy(row).minUseful&&(!policy(row).allowConcentration||state.focusIndex<0)?'일반 시험 유효 '+policy(row).minUseful+'줄 미달.'+(policy(row).allowConcentration?' 검증된 2줄 몰빵 조건도 미달.':''):
         b.stronger>=4&&b.p>=policy(row).trialPercent/100?'같은 세트·부위·주옵에서 역할점수 4점 이상 높은 완성품 '+b.stronger+'개.':
         !(state.role.owned||state.role.generic)?'미보유 역할 예비로 남길 현재 수치에 미달.':'목표 도달 방향 '+Math.round(b.p*100)+'%로 시험 기준 '+policy(row).trialPercent+'% 미달.');
@@ -448,7 +449,7 @@ function describe(row,roles,peers,index) {
     location:row.location,storage:row.storage,storageKnown:row.storageKnown,equipped:row.equipped,locked:row.locked,otherworld:row.otherworld,
     plannedFor:row.plannedFor,completed:row.completed,actionable:decision==='정리 추천'&&!row.completed&&!row.equipped&&!row.locked&&!row.storage&&!row.otherworld&&!row.issue&&!row.speedProtected,
     qualityDecision,naturalQualityDecision:natural?.action||'정리 추천',decision,role,reason,next,conversion,order:order.indexOf(a.gear)*100000+index,flatHits:row.flatHits,
-    fit:!b?null:{profileId:state.role.profileId,heroId:state.role.heroId,owned:state.role.owned,generic:!!state.role.generic,useful:original.useful.map(s=>s.type),currentRoleScore:round(original.base),
+    fit:!b?null:{profileId:state.role.profileId,heroId:state.role.heroId,owned:state.role.owned,generic:!!state.role.generic,basis:state.role.basis,trialEligible:state.role.trialEligible,useful:original.useful.map(s=>s.type),currentRoleScore:round(original.base),
       roleScoreRecordedReforge:round(original.ref),unit:'독립 역할점수',profile:state.role.name,slotFactor:state.slotAllowance,target:goal(row)+(state.role.conditional?4:0),
       completedPeers:b.coverage,peersAheadByFour:b.stronger,freePeersAheadByFour:b.freeAhead,trialDirectionFraction:isTrial?round(b.p*100)/100:null,
       ...(b.rasWeaponTrial?{trialBasis:'기라스 혼신 무기 대체품 부족'}:{})}};
@@ -460,14 +461,18 @@ function reportDate(instant) {
 function run(gearPath,stageDirectory,settingsFile,contextFile) {
   const settings=loadSettings(settingsFile);
   const context=JSON.parse(fs.readFileSync(contextFile,'utf8'));
-  const snapshot=loadSnapshot(gearPath,context),roles=buildRoles(snapshot.heroes),rows=snapshot.rows;
-  for (const row of rows) row.settings=settings;
+  const snapshot=loadSnapshot(gearPath,context),roles=buildRoles(snapshot.heroes,context.heroGoals?.excludedFutureHeroIds),rows=snapshot.rows;
+  for (const row of rows) {
+    row.settings=settings;
+    if(row.equippedHero)row.equipped=roles.findHero(row.equippedHero)?.name||row.equipped;
+  }
   const rolesByItem=new Map(rows.map(r=>[r.id,roles.forItem(r.raw)]));
   const peerIndex=makePeerIndex(rows,rolesByItem);
   const items=rows.map((r,i)=>describe(r,rolesByItem.get(r.id),peerIndex.get(signature(r))||new Map(),i));
   const heroGoals=applyPersonalGoals(snapshot,items,context);
   items.sort((a,b)=>(b.speed??0)-(a.speed??0)||a.order-b.order);
   const criteria=[
+    '전체 영웅 '+roles.heroes.length+'명 중 이 GEAR에서 확인한 보유 영웅 '+roles.heroes.filter(h=>h.owned).length+'명. 영웅별 장비 기준에서 수록 빌드와 강화 시험 적용 여부를 볼 수 있다.'+(roles.unrecognized.length?' 목록 밖 영웅 코드·이름 '+roles.unrecognized.length+'개.':''),
     'GEAR의 영웅 코드와 PvP 빌드를 대조한다. 장비에 맞는 보유 영웅 빌드가 없으면 공통 PvP 역할을 참고한다. 미보유 후보는 장래 보관 용도로 평가한다.',
     '최신 GEAR 원본 부옵과 강화 이력으로 독립 평가. 같은 세트·부위·주옵의 계정 내 완성품을 같은 영웅 역할로 비교했다. 역할명은 이 한 부위의 배치 후보이며 6부위 교체 지시는 아니다.',
     '원래 옵션으로 먼저 평가한 뒤, 현재 추가 강화 0~1회인 한 줄을 동일 PvP 역할의 주력 부옵으로 바꿔 다시 평가했다. 상급 변환석 범위의 최저치로 보관·강화 판단이 바뀌거나 같은 배치의 완성품이 의미 있게 좋아지는 경우를 표시한다. 깡공·깡방·깡생으로의 변환은 제외한다.',
@@ -482,7 +487,7 @@ function run(gearPath,stageDirectory,settingsFile,contextFile) {
     'GEAR의 미완성 강화 수치는 마지막 3강 분기이며 주옵 수치는 +15 기준으로 내보내질 수 있다. 보관함 표기가 없는 미착용품은 실제 위치를 게임에서 확인한다. 처리완료 상태는 작성 시점의 같은 파일 해시 기록이다.'
   ];
   const report={schemaVersion:1,kind:'account-pvp-independent-gear-review',generatedAt:new Date().toISOString(),settings,source:snapshot.source,history:snapshot.history,roleProfiles:roles.profileCount,
-    criteria,summary:{total:items.length,decisions:counts(items,'decision'),quality:counts(items,'qualityDecision'),directCandidates:items.filter(x=>x.actionable).length,
+    heroCatalog:{heroes:roles.heroes,unrecognized:roles.unrecognized},criteria,summary:{total:items.length,decisions:counts(items,'decision'),quality:counts(items,'qualityDecision'),directCandidates:items.filter(x=>x.actionable).length,
       conversionPlans:items.filter(x=>x.conversion).length,conversionChangesQuality:items.filter(x=>x.conversion?.changesQuality).length,
       completed:items.filter(x=>x.completed).length,otherworld:items.filter(x=>x.otherworld).length,speedProtected:items.filter(x=>x.speedProtected).length},items};
   const records=items.filter(item=>item.actionable);

@@ -43,7 +43,7 @@ function descriptions(config) {
       rows.push(hero.name+' · '+pieces.map(([set,n])=>sets[set]+n).join(' ')+' · '+goals.map(([s,n])=>labels[s]+' '+n).join(' '));
     }
   }
-  validGoal(rows.length>0,'사용할 영웅 목표가 없습니다.');
+  validGoal(rows.length>0||config.excludedFutureHeroIds?.length>0,'사용할 영웅 목표가 없습니다.');
   return rows;
 }
 

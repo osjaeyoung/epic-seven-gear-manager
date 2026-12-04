@@ -6800,13 +6800,8 @@
   ],
   "stats": [
    "AttackPercent",
-   "HealthPercent",
-   "DefensePercent",
-   "Speed",
    "EffectivenessPercent",
-   "Attack",
-   "Health",
-   "Defense"
+   "Speed"
   ],
   "primaryStats": [
    "AttackPercent",
@@ -6845,13 +6840,8 @@
   ],
   "stats": [
    "AttackPercent",
-   "HealthPercent",
-   "DefensePercent",
-   "Speed",
    "EffectivenessPercent",
-   "Attack",
-   "Health",
-   "Defense"
+   "Speed"
   ],
   "primaryStats": [
    "AttackPercent",
@@ -6891,12 +6881,7 @@
   "stats": [
    "AttackPercent",
    "EffectivenessPercent",
-   "Speed",
-   "HealthPercent",
-   "DefensePercent",
-   "Attack",
-   "Health",
-   "Defense"
+   "Speed"
   ],
   "primaryStats": [
    "AttackPercent",
@@ -6919,10 +6904,7 @@
    ]
   },
   "conditionalMain": {
-   "Necklace": [
-    "HealthPercent",
-    "DefensePercent"
-   ],
+   "Necklace": [],
    "Ring": [],
    "Boots": []
   }

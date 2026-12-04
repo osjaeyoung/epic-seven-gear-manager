@@ -32,7 +32,56 @@ function loadCmdCompleted(){
 }
 function reportDay(){return DATA.summary.reportDate;}
 function bulkNotes(){return DATA.notes;}
+function setupHeroCatalog(){
+  const directory=DATA.heroCatalog;
+  if(!directory?.heroes){$('heroCatalog').hidden=true;return;}
+  const heroes=directory.heroes.slice().sort((a,b)=>Number(b.owned)-Number(a.owned)||a.name.localeCompare(b.name,'ko'));
+  const select=$('catalogHero'), search=$('catalogSearch'), panel=$('catalogBuilds');
+  const names={AttackPercent:'공퍼',DefensePercent:'방퍼',HealthPercent:'생퍼',Speed:'속도',
+    CriticalHitChancePercent:'치확',CriticalHitDamagePercent:'치피',EffectivenessPercent:'효적',EffectResistancePercent:'효저'};
+  const stats=list=>(list||[]).map(s=>names[s]||s).join(' · ');
+  function show(){
+    const hero=heroes.find(h=>h.id===select.value);
+    if(!hero){panel.textContent='검색 결과가 없습니다.';return;}
+    if(!hero.builds.length){panel.textContent='도감에 등록된 영웅입니다. 개별 장비 기준은 자료가 부족해 미확정입니다.';return;}
+    const availability=hero.futureExcluded?'<p>이 계정의 개인 설정에서 미보유 후보로 제외한 영웅입니다.</p>':'';
+    panel.innerHTML=availability+hero.builds.map(b=>{
+      const source=b.basis==='curated'?'개별 설정':b.basis==='observed'?'착용 통계':'스킬 기반 추정';
+      const badges=[source,b.catalogOnly?'통계 열람':b.trialEligible?'강화 시험 적용':'보관 참고'];
+      if(b.basis==='observed'&&b.sampleCount!=null)badges.push('착용 표본 '+fmt(b.sampleCount)+'건');
+      if(b.basis==='observed'||b.rtaCount>0)badges.push(b.rtaAvailable===false?'실레나 집계 미확인':b.rtaCount?'동일 세트 실레나 '+fmt(b.rtaCount)+'경기':'공개 실레나 집계에 동일 조합 없음');
+      if(b.asOf)badges.push(b.asOf);
+      const lines=['주력 부옵 '+stats(b.primary),'보조 부옵 '+(stats(b.secondary)||'없음')];
+      for(const [slot,label] of [['Necklace','목걸이'],['Ring','반지'],['Boots','신발']]){
+        const main=stats(b.main?.[slot]), conditional=stats(b.conditionalMain?.[slot]);
+        lines.push(label+' '+([main,conditional&&'조건부 '+conditional].filter(Boolean).join(' / ')||'주옵 미확정'));
+      }
+      const medianNames={atk:'공격력',def:'방어력',hp:'생명력',spd:'속도',crit:'치확',cdmg:'치피',eff:'효적',res:'효저'};
+      const percent=new Set(['crit','cdmg','eff','res']);
+      const medians=Object.entries(medianNames).filter(([key])=>Number.isFinite(b.median?.[key]))
+        .map(([key,label])=>label+' '+fmt(b.median[key])+(percent.has(key)?'%':''));
+      const sourceUrl=/^https:\/\//i.test(b.source||'')?' <a href="'+esc(b.source)+'" target="_blank" rel="noopener noreferrer">출처</a>':'';
+      const setText=b.sets.map((name,i)=>name+(b.pieces?.[i]?' '+b.pieces[i]+'부위':'')).join(' · ');
+      return '<div class="candidate-detail"><h4>'+esc(b.name)+'</h4><p>'+esc(setText)+'</p><small>'+esc(badges.join(' · '))+'</small>'+
+        (medians.length?'<p>착용 스탯 중앙값 · '+esc(medians.join(' / '))+sourceUrl+'</p>':'')+
+        (b.reason?'<p>'+esc(b.reason)+sourceUrl+'</p>':'')+
+        (b.basis==='observed'?'<p>아래 부옵과 주옵은 착용 스탯에서 추정한 값입니다.</p>':'')+
+        '<p>'+lines.map(esc).join('<br>')+'</p></div>';
+    }).join('');
+  }
+  function filter(){
+    const text=search.value.trim().toLowerCase(),previous=select.value;
+    const hits=heroes.filter(h=>[h.name,h.en,h.id].some(n=>n&&n.toLowerCase().includes(text)));
+    select.replaceChildren(...hits.map(h=>new Option(h.name+(h.owned?' · 보유':''),h.id)));
+    if(hits.some(h=>h.id===previous))select.value=previous;
+    show();
+  }
+  search.addEventListener('input',filter);
+  select.addEventListener('change',show);
+  filter();
+}
 function renderPolicy(){
+  setupHeroCatalog();
   $('reportDate').textContent=reportDay();
   $('scopeCount').textContent='전체 장비 '+fmt(RECORDS.length)+'개';
   const s=DATA.summary;

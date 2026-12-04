@@ -184,6 +184,9 @@ def run(result_file, images=()):
             with ZipFile(legal / "Source.zip") as archive:
                 assert "backend/src/gear_cleanup/runner.py" in archive.namelist()
                 assert "backend/src/gear_cleanup/equip_filters_ui.py" in archive.namelist()
+                engine_data = Path(__file__).resolve().parent / "engine"
+                for name in ("hero-index.json", "extra-builds.json"):
+                    assert archive.read("engine/" + name) == (engine_data / name).read_bytes()
             with ZipFile(legal / "Licenses.zip") as archive:
                 assert "Application-GPLv3.txt" in archive.namelist()
             result["ok"] = True
