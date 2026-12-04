@@ -1,6 +1,6 @@
 """Grade one chosen Fribbels export and publish its JSON and offline HTML together."""
 from contextlib import ExitStack, closing
-from hashlib import file_digest
+from hashlib import file_digest, sha256
 import json
 import os
 from pathlib import Path
@@ -15,6 +15,17 @@ from src.gear_cleanup.targets import build_manifest
 
 
 ASSETS = Path(__file__).resolve().parent
+
+
+def goals_path(gear):
+    return gear.with_name(gear.stem + ".영웅목표.json")
+
+
+def _read_goals(gear):
+    try:
+        return goals_path(gear).read_bytes()
+    except FileNotFoundError:
+        return None
 
 
 def _json(path, value):
@@ -32,7 +43,7 @@ def _publication_copy(source, directory, scratch):
     return temp
 
 
-def _publish(directory, stage, gear, digest):
+def _publish(directory, stage, gear, digest, goal_bytes):
     # A transaction serializes independent EXE instances. JSON is the commit marker
     # watched by the cleanup window. Prepare all backups before the first replace.
     with closing(sqlite3.connect(directory / ".publish.sqlite3", timeout=30)) as lock, lock, ExitStack() as scratch:
@@ -40,6 +51,8 @@ def _publish(directory, stage, gear, digest):
         with gear.open("rb") as data:
             if file_digest(data, "sha256").hexdigest() != digest:
                 raise ValueError("판정 도중 원본 GEAR가 바뀌었습니다. 새 파일로 다시 판정하세요.")
+        if _read_goals(gear) != goal_bytes:
+            raise ValueError("판정 도중 영웅 목표가 바뀌었습니다. 다시 판정하세요.")
         names = ("판정설정.json", "장비판정.html", "장비판정.json")
         incoming = {name: _publication_copy(stage / name, directory, scratch) for name in names}
         backups = {}
@@ -88,6 +101,14 @@ def generate(gear, out_dir, settings, *, node, completed_dir):
     # Validate screen identity against all gear, including items later protected by the grader.
     manifest = build_manifest(source, [str(key) for key in ids], allow_bucket_identity=True)
     digest = source["sha256"]
+    goal_bytes = _read_goals(gear)
+    if goal_bytes is not None:
+        try:
+            goal_config = json.loads(goal_bytes.decode("utf-8-sig"))
+            if not isinstance(goal_config, dict) or goal_config.get("version") != 1:
+                raise ValueError("version 1 형식이 필요합니다")
+        except (UnicodeError, ValueError) as exc:
+            raise ValueError(f"{goals_path(gear).name}을 읽을 수 없습니다. {exc}") from exc
     refresh_reports(gear, digest)
     completed = read_completed(gear, digest)
     with TemporaryDirectory(dir=out_dir, prefix=".grade-") as temp:
@@ -97,6 +118,9 @@ def generate(gear, out_dir, settings, *, node, completed_dir):
             "excluded": {r["id"]: r["reasons"] for r in manifest["excluded"]},
             "outputDir": str(out_dir), "completionScript": str(Path(completed_dir).resolve() / (digest + ".js")),
         }
+        if goal_bytes is not None:
+            context["heroGoals"] = goal_config
+            context["heroGoalsSha256"] = sha256(goal_bytes).hexdigest()
         _json(stage / "context.json", context)
         _json(stage / "판정설정.json", settings)
         args = [str(node), str(ASSETS / "review.cjs"), "--gear", str(gear), "--stage", str(stage),
@@ -110,5 +134,19 @@ def generate(gear, out_dir, settings, *, node, completed_dir):
                 or {item["id"] for item in report["items"]} != {str(key) for key in ids}):
             raise ValueError("판정 결과와 원본 장비 목록이 다릅니다.")
         _json(stage / "판정설정.json", report["settings"])
-        _publish(out_dir, stage, gear, digest)
+        _publish(out_dir, stage, gear, digest, goal_bytes)
         return {**report["summary"], **{key: report["cleanupImport"][key] for key in ("eligibleCount", "requestedCount")}}
+
+
+if __name__ == "__main__":
+    import argparse
+    import sys
+    from src.gear_cleanup.completed_store import REVIEW_DIRECTORY
+
+    parser = argparse.ArgumentParser(description="GEAR와 같은 이름의 영웅 목표로 장비를 판정합니다.")
+    parser.add_argument("--gear", required=True, type=Path)
+    parser.add_argument("--out-dir", required=True, type=Path)
+    parser.add_argument("--node", required=True)
+    options = parser.parse_args()
+    result = generate(options.gear, options.out_dir, json.load(sys.stdin), node=options.node, completed_dir=REVIEW_DIRECTORY)
+    print(json.dumps(result, ensure_ascii=False))

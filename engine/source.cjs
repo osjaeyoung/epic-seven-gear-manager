@@ -71,6 +71,7 @@ function loadSnapshot(file,context) {
     if (seen.has(id) || sourceId==null) throw Error('장비 ID 중복 또는 누락 '+id);
     seen.add(id);
     const errors = [];
+    if (!Number.isInteger(raw.level) || raw.level <= 0) errors.push('장비 레벨을 확인할 수 없습니다');
     const subs = verifiedSubs(raw,errors);
     const slot = slots[raw.gear], set = sets[raw.set];
     const stage = Math.floor(raw.enhance/3)*3, extra = reveals[raw.rank];
@@ -107,4 +108,4 @@ function loadSnapshot(file,context) {
     heroes,rows,history:{matchedCompleted:rows.filter(x=>x.completed).length}};
 }
 
-module.exports = {loadSnapshot, reveals};
+module.exports = {loadSnapshot, reveals, sets};

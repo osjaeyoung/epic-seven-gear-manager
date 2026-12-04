@@ -5,6 +5,7 @@ const {parseArgs} = require('node:util');
 const {loadSnapshot, reveals} = require('./source.cjs');
 const {buildRoles} = require('./roles.cjs');
 const {render} = require('./render_independent.cjs');
+const {applyPersonalGoals} = require('./personal-grade.cjs');
 const gemRanges = require('./mod-gems.json');
 
 const SP='Speed', CC='CriticalHitChancePercent', CD='CriticalHitDamagePercent';
@@ -464,6 +465,7 @@ function run(gearPath,stageDirectory,settingsFile,contextFile) {
   const rolesByItem=new Map(rows.map(r=>[r.id,roles.forItem(r.raw)]));
   const peerIndex=makePeerIndex(rows,rolesByItem);
   const items=rows.map((r,i)=>describe(r,rolesByItem.get(r.id),peerIndex.get(signature(r))||new Map(),i));
+  const heroGoals=applyPersonalGoals(snapshot,items,context);
   items.sort((a,b)=>(b.speed??0)-(a.speed??0)||a.order-b.order);
   const criteria=[
     'GEAR의 영웅 코드와 PvP 빌드를 대조한다. 장비에 맞는 보유 영웅 빌드가 없으면 공통 PvP 역할을 참고한다. 미보유 후보는 장래 보관 용도로 평가한다.',
@@ -484,6 +486,10 @@ function run(gearPath,stageDirectory,settingsFile,contextFile) {
       conversionPlans:items.filter(x=>x.conversion).length,conversionChangesQuality:items.filter(x=>x.conversion?.changesQuality).length,
       completed:items.filter(x=>x.completed).length,otherworld:items.filter(x=>x.otherworld).length,speedProtected:items.filter(x=>x.speedProtected).length},items};
   const records=items.filter(item=>item.actionable);
+  if (heroGoals) {
+    report.heroGoals=heroGoals;
+    criteria.unshift('개인 목표 '+heroGoals.heroes.length+'명 적용. 영웅별 기준으로 판정한 장비 '+heroGoals.matched+'개.',...heroGoals.heroes);
+  }
   for(const item of records){
     if(item.decision!=='정리 추천'||item.completed||item.otherworld||item.equipped||item.locked||item.storage||item.speedProtected||item.plannedFor||item.conversion)throw Error('정리 대상과 보호 조건이 다릅니다. '+item.id);
   }

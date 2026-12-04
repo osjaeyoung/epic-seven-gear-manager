@@ -1,6 +1,6 @@
 {
   "minimum_version": "0.1.0",
-  "latest_version": "0.1.1",
+  "latest_version": "0.1.2",
   "download_url": "https://github.com/osjaeyoung/epic-seven-gear-manager/releases/latest",
-  "message": "공개 릴리스에서 Windows용 장비관리를 내려받을 수 있습니다."
+  "message": "영웅별 목표 판정과 인벤토리 스크롤·장비 인식을 개선했습니다."
 }

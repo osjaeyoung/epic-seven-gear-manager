@@ -212,12 +212,15 @@ SLOT_LABELS = ("Weapon", "Armor", "Helmet", "Weapon", "Armor", "Helmet",
                "Necklace", "Ring", "Necklace", "Helmet",
                "Necklace", "Weapon", "Weapon", "Necklace", "Ring",
                "Armor", "Armor", "Armor", "Ring", "Helmet", "Necklace", "Weapon",
-               "Armor", "Ring", "Ring", "Armor", "Necklace", "Weapon", "Armor", "Necklace", "Boots")
+              "Armor", "Ring", "Ring", "Armor", "Necklace", "Weapon", "Armor", "Necklace", "Boots")
+EXTRA_SLOT_LABELS = ("Armor", "Weapon", "Necklace", "Helmet", "Ring",
+                     "Boots", "Boots", "Boots", "Boots", "Boots")
+EXTRA_SET_LABELS = ("DefenseSet", "UnitySet")
 STAT_LABELS = ("Attack", "Health", "Defense", "Speed", "CriticalHitChancePercent",
                "CriticalHitDamagePercent", "EffectivenessPercent", "EffectResistancePercent")
 
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=None)
 def _reference_strip(name, count, mode="RGB"):
     with Image.open(TEMPLATE_DIR / (name + ".png")) as image:
         strip = np.asarray(image.convert(mode))
@@ -368,9 +371,15 @@ def _typed_stat(rgb, x, y, number):
 
 
 def _read_slot(rgb, x, y):
-    return _unique_icon(rgb[y+27:y+60, x+12:x+67],
-                        _reference_strip("inventory_slot_art", len(SLOT_LABELS)),
-                        SLOT_LABELS, .91, .08)
+    art = rgb[y+27:y+60, x+12:x+67]
+    templates = _reference_strip("inventory_slot_art", len(SLOT_LABELS))
+    slot = _unique_icon(art, templates, SLOT_LABELS, .91, .08)
+    if slot is not None:
+        return slot
+    # These level-85 families share item art across sets. Compare their portrait
+    # interior against all slots, without using the set emblem or the target list.
+    extra = _reference_strip("inventory_slot_art_extra", len(EXTRA_SLOT_LABELS))
+    return _unique_icon(art, templates + extra, SLOT_LABELS + EXTRA_SLOT_LABELS, .94, .10)
 
 
 @lru_cache(maxsize=1)
@@ -388,7 +397,12 @@ def _read_set(rgb, x, y):
     # The same glyph can move by half a pixel after scrolling. Compare the
     # entire emblem at those offsets and require a clear lead over other sets.
     enlarged = cv2.resize(badge, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC)
-    return _unique_icon(enlarged, _set_glyphs_2x(), SET_LABELS, .93, .20)
+    name = _unique_icon(enlarged, _set_glyphs_2x(), SET_LABELS, .93, .20)
+    if name is not None:
+        return name
+    templates = _reference_strip("inventory_set_glyphs", len(SET_LABELS))
+    extra = _reference_strip("inventory_set_glyphs_extra", len(EXTRA_SET_LABELS))
+    return _unique_icon(badge, templates + extra, SET_LABELS + EXTRA_SET_LABELS, .95, .12)
 
 
 def _read_card_icons(rgb, card):

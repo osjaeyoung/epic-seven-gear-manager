@@ -52,7 +52,8 @@ HELP = (
      "재료 추출은 게임에서 직접 진행하세요."),
     ("판정할 때 필요한 파일",
      "Fribbels에서 내보낸 본인의 gear.txt 또는 장비 JSON을 선택하세요. 장비를 팔거나 새로 강화했다면 "
-     "GEAR를 갱신해 다시 판정하세요. 결과 HTML과 JSON은 이 PC의 Windows 사용자별 결과 폴더에 저장됩니다."),
+     "GEAR를 갱신해 다시 판정하세요. gear.txt 옆에 gear.영웅목표.json이 있으면 개인 목표와 실물 대체품을 함께 봅니다. "
+     "결과 HTML과 JSON은 이 PC의 Windows 사용자별 결과 폴더에 저장됩니다."),
 )
 
 
@@ -89,15 +90,25 @@ def stamp(path):
     return stat.st_size, stat.st_mtime_ns, stat.st_ino
 
 
+def goals_digest(source):
+    from engine.public_grade import goals_path
+
+    try:
+        return sha256(goals_path(source).read_bytes()).hexdigest()
+    except FileNotFoundError:
+        return None
+
+
 @dataclass
 class Outcome:
     source: Path
     folder: Path
     stamps: tuple
     counts: tuple
+    goal_digest: str | None = None
 
     def is_current(self):
-        return self.stamps == tuple(stamp(p) for p in
+        return self.goal_digest == goals_digest(self.source) and self.stamps == tuple(stamp(p) for p in
                                     (self.source, self.folder / REPORT_JSON, self.folder / REPORT_HTML))
 
 
@@ -127,7 +138,10 @@ def grade(source, settings):
     counts = (summary["total"], summary["decisions"].get("강화 시험", 0), imported["eligibleCount"],
               imported["requestedCount"] - imported["eligibleCount"])
     remember_source(source)
-    return Outcome(source, folder, stamps, counts)
+    goal_digest = report.get("heroGoals", {}).get("sha256")
+    if goal_digest != goals_digest(source):
+        raise ValueError("영웅 목표 파일이 바뀌었습니다. 다시 판정하세요.")
+    return Outcome(source, folder, stamps, counts, goal_digest)
 
 
 class EquipmentApp:
@@ -310,7 +324,9 @@ class EquipmentApp:
             for key, *_ in FIELDS:
                 self.fields[key].set(str(settings[key]))
             self.focused.set(settings["allowConcentration"])
-            self.status.set("파일을 선택했습니다. 장비 판정을 누르세요.")
+            from engine.public_grade import goals_path
+            self.status.set("영웅 목표 파일을 찾았습니다. 장비 판정을 누르세요." if goals_path(path).is_file()
+                            else "파일을 선택했습니다. 장비 판정을 누르세요.")
         except (OSError, ValueError, TypeError, tk.TclError):
             for key, _, default, *_ in FIELDS:
                 self.fields[key].set(str(default))
@@ -369,7 +385,8 @@ class EquipmentApp:
         self.report_button.configure(text="판정 이유 보기 (HTML)")
         for button in (self.report_button, self.clean_button, self.folder_button):
             button.state(["!disabled"])
-        self.status.set("판정을 마쳤습니다. HTML에서 장비별 이유와 다음 강화 조건을 볼 수 있습니다.")
+        self.status.set(("영웅별 목표를 적용했습니다. " if self.result.goal_digest else "") +
+                        "판정 HTML에서 장비별 이유와 다음 강화 조건을 확인하세요.")
 
     def ready(self):
         try:

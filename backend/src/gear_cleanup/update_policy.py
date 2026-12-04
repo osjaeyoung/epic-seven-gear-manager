@@ -29,7 +29,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 from .runtime_paths import ASSET_ROOT, DATA_ROOT, PUBLIC
 
 
-VERSION = "0.1.1"
+VERSION = "0.1.2"
 POLICY_ENV = "GEAR_CLEANUP_UPDATE_POLICY_URL"
 MAX_POLICY_BYTES = 64 * 1024
 FETCH_TIMEOUT_SECONDS = 3

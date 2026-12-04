@@ -104,4 +104,4 @@ function render(report, outPath,current,context) {
     .replace('인벤에서 장비정리 자동선택 가능','인벤 자동선택 대상 · 기처리 포함');
   fs.writeFileSync(outPath,template.replace('__CURRENT_VIEW_SCRIPT__',()=>frontend).replace('__GEAR_DATA_JSON__',()=>safeData),'utf8');
 }
-module.exports={render};
+module.exports={render,projectedSubstat,caps90};

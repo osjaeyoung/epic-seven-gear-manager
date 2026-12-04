@@ -18,7 +18,7 @@ import cv2
 import numpy as np
 from PIL import Image
 
-from .live_vision import LiveInventoryReader, VALUE_CENTERS, matches_candidate, visual_distance
+from .live_vision import COLUMNS, GRID, LiveInventoryReader, VALUE_CENTERS, matches_candidate, visual_distance
 from .reader import GearDetailReader
 from .runner import Card, View, SafeSelectionSkip
 from .sale_dialog import SaleDialogReader
@@ -306,6 +306,30 @@ def _substat_speed(stats):
     return next((stat["value"] for stat in stats if stat["type"] == "Speed"), 0)
 
 
+def _grid_scroll_pixels(before, after):
+    """Measure real downward travel from two distinctive strips of stat digits."""
+    if before is None or after is None or before.shape != (720, 1280, 3) or after.shape != before.shape:
+        return None
+
+    def digit_mask(frame):
+        columns = [frame[GRID[1]+2:GRID[3]-2, x+119:x+171].min(axis=2) for x in COLUMNS]
+        return np.uint8(np.concatenate(columns, axis=1) > 105)
+
+    old, new = digit_mask(before), digit_mask(after)
+    shifts = []
+    for start in (4, 82):
+        patch = new[start:start+72]
+        if np.count_nonzero(patch) < 100:
+            return None
+        scores = cv2.matchTemplate(old[start:], patch, cv2.TM_CCOEFF_NORMED)[:, 0]
+        shift = int(np.argmax(scores))
+        alternatives = scores[np.abs(np.arange(scores.size) - shift) > 4]
+        if shift < 80 or scores[shift] < .88 or scores[shift] - alternatives.max() < .12:
+            return None
+        shifts.append(shift)
+    return max(shifts) if abs(shifts[0] - shifts[1]) <= 1 else None
+
+
 def _scroll_print(features):
     if not features.get("slot") or not features.get("set"):
         return ()
@@ -347,6 +371,9 @@ class LiveCleanupPort:
         self.last_observed_check_count = None
         self.frame = None
         self.last_scroll_frame = None
+        self.last_wheel_notches = 0
+        self.wheel_samples = 0
+        self.wheel_rows = 1
         self.numeric_frame = None
         self.numeric_keys = {}
         self.unstable_unchecked_box = None
@@ -832,7 +859,20 @@ class LiveCleanupPort:
     def _scroll_grid(self, current, one_row):
         if current.state != "inventory" or self.cancelled():
             return False
+        # A WM_MOUSEWHEEL notch can advance about three rows. Calibrate on
+        # single-notch moves before spending more than one on any page.
+        measured = None
+        if not one_row and self.last_wheel_notches == 1:
+            measured = _grid_scroll_pixels(self.last_scroll_frame, self.frame)
+            if measured is not None:
+                # At the calibrated 1280x720 size rows repeat every 129 px;
+                # one pixel accounts for raster rounding. Never round down a
+                # larger movement or reduce the stride on a clamped last page.
+                rows_per_notch = max(1, (measured - 1 + 128) // 129)
+                self.wheel_rows = max(self.wheel_rows, rows_per_notch)
+                self.wheel_samples += 1
         self.last_scroll_frame = self.frame
+        self.last_wheel_notches = 0
         self.unstable_unchecked_box = None
         # Detector accepts complete card rectangles only. Group each horizontal
         # row with a small tolerance for per-column border detection jitter.
@@ -842,9 +882,10 @@ class LiveCleanupPort:
             row = next((top for top in row_columns if abs(top - y) <= 5), y)
             row_columns.setdefault(row, set()).add(x)
         complete_rows = sum(len(columns) == 4 for columns in row_columns.values())
-        steps = 1 if one_row else max(1, complete_rows)
+        steps = 1 if one_row or self.wheel_samples < 2 else max(1, complete_rows // self.wheel_rows)
         self._record({"event": "scroll_request", "rows": steps, "complete_rows": complete_rows,
-                      "confirming_end": one_row})
+                      "confirming_end": one_row, "wheel_notches": steps,
+                      "observed_travel_px": measured, "rows_per_notch": self.wheel_rows if self.wheel_samples else None})
         posted = 0
         try:
             for step in range(steps):
@@ -858,6 +899,7 @@ class LiveCleanupPort:
             self.last_error = f"게임 창에 휠 입력을 전달하지 못했습니다. {error}"
             self._record({"event": "wheel_post_failed", "detail": self.last_error, "posted": posted})
             return False
+        self.last_wheel_notches = posted
         return True
 
     def rewind(self):

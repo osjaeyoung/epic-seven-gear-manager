@@ -156,22 +156,23 @@ class GearDetailReader:
             scores.append(float(score))
         return {**record, "text": expected, "confidence": min(scores), "source": "stat_value_consensus"}
 
-    def _single_speed_value(self, rgb, box):
-        """Locate an intact, right-aligned printed digit even if detection missed it."""
+    def _anchored_digits(self, rgb, box, expected=None):
+        """Read intact right-aligned digits from one stat row, independent of the detector box."""
         left, top, right, bottom = box
         cell = rgb[top:bottom, left:right]
         gray = cv2.cvtColor(cell, cv2.COLOR_RGB2GRAY)
         mask = np.uint8(gray > 100) * 255
         parts = cv2.connectedComponentsWithStats(mask)[2][1:]
-        if len(parts) != 1:
+        digits = len(expected) if expected else 1
+        if len(parts) != digits:
             return None
-        x, y, w, h, area = map(int, parts[0])
-        if not (1215 <= left + x + w - 1 <= 1218 and 4 <= w <= 12
-                and 14 <= h <= 17 and 2 <= y and y+h+2 <= gray.shape[0]
-                and area >= 30 and gray.max() >= 180):
+        x, y, w, h = cv2.boundingRect(mask)
+        if not (1215 <= left + x + w - 1 <= 1218 and 14 <= h <= 17
+                and 2 <= y and y+h+2 <= gray.shape[0] and gray.max() >= 180
+                and all(4 <= dw <= 12 and 14 <= dh <= 17 and area >= 30
+                        for _, _, dw, dh, area in parts)):
             return None
         # Guard the entire value column against a faint leading digit or suffix.
-        # A half-rendered two-digit speed must never be read as a smaller value.
         if max(gray[:, :x-2].max(initial=0), gray[:, x+w+2:].max(initial=0)) >= 65:
             return None
         readings = []
@@ -181,17 +182,22 @@ class GearDetailReader:
             if len(rows or []) != 1:
                 return None
             text, confidence = rows[0]
-            if not re.fullmatch(r"[1-9]", text) or confidence < max(.99, self.threshold):
+            if ((text != expected if expected else not re.fullmatch(r"[1-9]", text))
+                    or confidence < max(.99, self.threshold)):
                 return None
             readings.append((text, float(confidence)))
         if readings[0][0] != readings[1][0]:
             return None
         return {"text": readings[0][0], "confidence": min(score for _, score in readings),
                 "box": [left+x, top+y, left+x+w, top+y+h], "source": "stat_value_consensus",
-                "method": "anchored_single_speed_digit"}
+                "method": "anchored_stat_digits" if expected else "anchored_single_speed_digit"}
 
     def _reread_enhance(self, rgb, record):
         expected = compact(record["text"])
+        # A faint plus can look like the leading 1 of an impossible badge
+        # such as "17". Verify the plus's two crossing strokes below.
+        if re.fullmatch(r"1[6-9]", expected):
+            expected = "+" + expected[1]
         if not re.fullmatch(r"\+(?:[0-9]|1[0-5])", expected):
             return None
         # The white plus and digits sit on a colored badge. Keep neutral ink
@@ -207,17 +213,23 @@ class GearDetailReader:
         if not (4 <= parts[0][2] <= 8 and 4 <= parts[0][3] <= 8
                 and all(3 <= dw <= 9 and 10 <= dh <= 14 for _, _, dw, dh, _ in parts[1:])):
             return None
+        px, py, pw, ph, _ = parts[0]
+        cross = mask[py:py+ph, px:px+pw].astype(bool)
+        if not (cross.any(axis=0).all() and cross.any(axis=1).all()
+                and cross.sum(axis=0).max() >= ph - 1 and cross.sum(axis=1).max() >= pw - 1
+                and not cross[0,0] and not cross[-1,-1]):
+            return None
         ink = np.maximum(0, gray.astype(np.int16) - 100).astype(np.uint8)
         gray_ink = cv2.normalize(ink, None, 0, 255, cv2.NORM_MINMAX)
         scores = []
-        for patch in (gray_ink, mask[top:top+h, left:left+w]):
+        for patch in (gray_ink[top:top+h, left:left+w], mask[top:top+h, left:left+w]):
             padded = cv2.copyMakeBorder(patch, 3, 3, 3, 3, cv2.BORDER_CONSTANT)
             view = cv2.cvtColor(cv2.resize(padded, None, fx=3, fy=3), cv2.COLOR_GRAY2BGR)
             rows, _ = self._engine()(view, use_det=False, use_cls=False)
             if len(rows or []) != 1 or rows[0][0] != expected or rows[0][1] < max(.99, self.threshold):
                 return None
             scores.append(float(rows[0][1]))
-        return {**record, "confidence": min(scores), "source": "enhancement_badge_consensus"}
+        return {**record, "text": expected, "confidence": min(scores), "source": "enhancement_badge_consensus"}
 
     @staticmethod
     def _has_unbadged_corner(rgb):
@@ -242,7 +254,7 @@ class GearDetailReader:
         tail = text[len(names[0]):]
         # In this font OCR sometimes joins "(0" into the single glyph "이".
         # Permit only a count suffix after the complete set name.
-        if tail and not re.fullmatch(r"(?:[\[(]?[0-6]|이)/[246][\])}]?", tail):
+        if tail and not re.fullmatch(r"[\[(]?(?:[0-6]|이)/[246][\])}]?", tail):
             return None
         x, y, right, bottom = record["box"]
         if not (913 <= x <= 923 and 550 <= y <= 562 and x + 65 <= right <= 1226 and 572 <= bottom <= 583):
@@ -251,9 +263,22 @@ class GearDetailReader:
         badge = cv2.resize(rgb[546:587, 877:916], None, fx=1.1, fy=1.1)
         observed = _unique_icon(badge, _reference_strip("inventory_set_glyphs", len(SET_LABELS)),
                                 SET_LABELS, .93, .18)
-        if observed != SETS[names[0]]:
+        name = names[0]
+        if observed == SETS[name]:
+            return name
+        # Some scaled emblems differ slightly from the inventory icon.
+        # Require its independently identified class AND read the full printed
+        # name on its own, shielding the OCR from the adjacent piece count.
+        if observed is not None or _unique_icon(badge, _reference_strip("inventory_set_glyphs", len(SET_LABELS)),
+                                                SET_LABELS, .89, .25) != SETS[name]:
             return None
-        return names[0]
+        name_rgb = rgb[552:580, 916:916+16*len(name)+5]
+        ink = np.uint8(name_rgb.min(axis=2) > 150) * 255
+        for view in (cv2.cvtColor(name_rgb, cv2.COLOR_RGB2BGR), cv2.cvtColor(ink, cv2.COLOR_GRAY2BGR)):
+            rows, _ = self._engine()(cv2.resize(view, None, fx=3, fy=3), use_det=False, use_cls=False)
+            if len(rows or []) != 1 or compact(rows[0][0]) != name or rows[0][1] < max(.99, self.threshold):
+                return None
+        return name
 
     def read(self, client_rgb: np.ndarray, scene: dict) -> dict:
         result = {"complete": False, "errors": [], "warnings": [], "substats": [], "evidence": {},
@@ -285,12 +310,12 @@ class GearDetailReader:
         def take(name, box, minimum=None, single_speed=False):
             candidates = within(box)
             if single_speed and len(candidates) <= 1:
-                digit = self._single_speed_value(client_rgb, box)
+                digit = self._anchored_digits(client_rgb, box)
                 if digit:
                     detected = compact(candidates[0]["text"]) if candidates else ""
                     # A detected zero cannot be a stat. Preserve all plausible
                     # conflicting detector readings instead of guessing which won.
-                    if detected not in ("", "0", digit["text"]):
+                    if detected not in ("", "0", "<", digit["text"]):
                         result["errors"].append(name + "_conflicting_speed_readings")
                         return None
                     result["evidence"][name] = digit
@@ -308,6 +333,9 @@ class GearDetailReader:
                         return set_name
                 if name.endswith("_value"):
                     reread = self._reread_stat_value(client_rgb, record)
+                    expected = compact(record["text"])
+                    if not reread and name.startswith("sub") and re.fullmatch(r"[1-9][0-9]", expected):
+                        reread = self._anchored_digits(client_rgb, box, expected)
                     if reread:
                         result["evidence"][name] = reread
                         return compact(reread["text"])

@@ -72,7 +72,9 @@ jobs:
         run: |
           python -m pip install --disable-pip-version-check -r requirements-build.txt
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          node --test tests/fervor-trial.test.cjs
+          node --test
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m unittest discover -s tests -p 'test_*.py'
 
       - name: Build from checked-out source
         run: python build.py
